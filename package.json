@@ -1,0 +1,79 @@
+{
+  "name": "dsh-search-relay",
+  "version": "0.2.1",
+  "type": "module",
+  "description": "Per-request direct, named-account, or fixed egress for DeepSeek Harness web_fetch, with a settings section, loopback proxy for AI-authored commands, and Agent-editable domain lists.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "web-fetch",
+    "proxy",
+    "http-proxy",
+    "egress",
+    "relay",
+    "network"
+  ],
+  "license": "MIT",
+  "author": "xiant (https://github.com/sorbte)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sorbte/dsh-search-relay.git"
+  },
+  "homepage": "https://github.com/sorbte/dsh-search-relay#readme",
+  "bugs": {
+    "url": "https://github.com/sorbte/dsh-search-relay/issues"
+  },
+  "engines": {
+    "node": ">=20.11.0",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "main": "./index.js",
+  "bin": {
+    "relayctl": "./scripts/relayctl.mjs"
+  },
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "scripts",
+    "seeds",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build:client": "node scripts/build-client.mjs",
+    "check": "node --check index.js && node --check src/config.js && node --check src/routes.js && node --check src/proxy-detect.js && node --check src/transport.js && node --check src/egress.js && node --check src/local-proxy.js && node --check src/accounts.js && node --check src/manager.js && node --check src/host-api.js && node --check src/agent-tool.js && node --check client.js && node --check scripts/relayctl.mjs && node --check scripts/build-client.mjs",
+    "relayctl": "node scripts/relayctl.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

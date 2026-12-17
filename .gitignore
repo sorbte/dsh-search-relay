@@ -1,0 +1,13 @@
+node_modules/
+.tmp/
+*.log
+coverage/
+*.tgz
+dist/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local working material: never part of the public repository or release.
+design/
+test/

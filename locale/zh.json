@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "搜索中转",
+    "description": "让 web_fetch 和 AI 自己写的下载命令（git clone、pip、curl、Python）都按请求自动切换直连与本地代理：GitHub 等国外慢站/被墙站优先走代理，国内站点保持直连，代理没开时自动回退直连。不设置进程级全局代理；唯一的监听是本机 loopback 代理，供模型执行的命令使用。"
+  }
+}

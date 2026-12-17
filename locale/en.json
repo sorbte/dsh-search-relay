@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Search relay",
+    "description": "Gives web_fetch and model-authored downloads (git clone, pip, curl, Python) per-request direct or proxy egress: slow or blocked sites prefer your local proxy, Chinese sites stay direct, and a proxy that is not running falls back to direct. No process-wide proxy; the only listener is a loopback proxy for model-run commands."
+  }
+}

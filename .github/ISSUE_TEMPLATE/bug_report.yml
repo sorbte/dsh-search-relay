@@ -1,0 +1,49 @@
+name: Bug report
+description: Report routing, proxy, installation, or compatibility problems.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please remove proxy URLs, credentials,
+        certificates, and server addresses from logs before pasting them.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the error text and which tool/command produced it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: DSH version, Node version, and OS.
+      placeholder: "DSH 0.3.x-rc, Node 24.x, Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Relevant configuration (redacted)
+      description: Mode, strategy, and proxy scheme/host type only; never paste credentials.
+      render: yaml
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (redacted)
+      render: text

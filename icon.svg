@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Search relay">
+  <defs>
+    <linearGradient id="relayBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+    <linearGradient id="relayGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#relayBg)"/>
+  <rect x="4" y="4" width="120" height="60" rx="30" fill="url(#relayGlow)"/>
+
+  <!-- The border being crossed: a dashed vertical line. -->
+  <line x1="64" y1="30" x2="64" y2="98" stroke="#ffffff" stroke-opacity="0.45" stroke-width="4" stroke-dasharray="6 9" stroke-linecap="round"/>
+
+  <!-- Outbound arrow (direct to proxy). -->
+  <path d="M30 46h56" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M76 35l11 11-11 11" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Return arrow (proxy back to direct), drawn with a slight glow gap. -->
+  <path d="M98 82H42" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-opacity="0.92"/>
+  <path d="M52 71L41 82l11 11" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.92"/>
+
+  <!-- Relay node on the crossing point. -->
+  <circle cx="64" cy="64" r="7" fill="#ffffff"/>
+  <circle cx="64" cy="64" r="3" fill="#4338ca"/>
+</svg>
