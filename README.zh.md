@@ -34,6 +34,9 @@ flowchart LR
 
 ## 快速开始
 
+兼容性：DeepSeek Harness 0.4.x（`engines.dsh` 为 `^0.4.0-rc.1`；已在
+`0.4.0-rc.1` 验证）。
+
 ```powershell
 # 1. 自检与下载（不需要 DSH，和插件同一套选路）
 node scripts/relayctl.mjs status

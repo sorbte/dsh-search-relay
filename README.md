@@ -42,6 +42,9 @@ flowchart LR
 
 ## Quick start
 
+Compatibility: DeepSeek Harness 0.4.x (`engines.dsh` is `^0.4.0-rc.1`;
+tested on `0.4.0-rc.1`).
+
 ```powershell
 # 1. Self-check and downloads (no DSH required; same direct/proxy routing)
 node scripts/relayctl.mjs status

@@ -1,6 +1,6 @@
 {
   "name": "dsh-search-relay",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "type": "module",
   "description": "Per-request direct, named-account, or fixed egress for DeepSeek Harness web_fetch, with a settings section, loopback proxy for AI-authored commands, and Agent-editable domain lists.",
   "keywords": [
@@ -26,7 +26,7 @@
   },
   "engines": {
     "node": ">=20.11.0",
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.4.0-rc.1"
   },
   "main": "./index.js",
   "bin": {

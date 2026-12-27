@@ -13,7 +13,7 @@
 export const PROVIDER_ID = 'relay'
 
 /** Plugin version, mirrored from package.json for the User-Agent. */
-export const VERSION = '0.2.1'
+export const VERSION = '0.2.2'
 
 /**
  * Hosts that are slow or unreachable from mainland China without a proxy.

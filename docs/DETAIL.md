@@ -7,6 +7,9 @@
 0.2.0 起还提供一个 DSH 设置页（**设置 → 搜索中转**）和 Agent 工具 `search_relay_manage`，用于管理多个代理账号、
 默认账号和一个可导入导出的统一域名规则清单。
 
+当前版本面向 DeepSeek Harness 0.4.x：`package.json` 的 `engines.dsh` 为
+`^0.4.0-rc.1`，已在 `0.4.0-rc.1` 验证；更早的 DSH 版本会被版本兼容检查拒绝。
+
 ## 解决什么问题
 
 不开代理时，`raw.githubusercontent.com` 直接连接被重置，`github.com` 能打开但经常很慢；
